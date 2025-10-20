@@ -30,7 +30,7 @@
   "author": "GKE Auto-Heal Team",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@playwright/test": "^1.40.0",
+    "@playwright/test": "^1.56.1",
     "@types/node": "^20.9.0",
     "typescript": "^5.2.0"
   },
